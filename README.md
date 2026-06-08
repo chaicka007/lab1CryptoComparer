@@ -1,4 +1,4 @@
-# CryptoComparer — Сравнение алгоритмов шифрования (.NET 8 / WinForms)
+# CryptoComparer — Сравнение алгоритмов шифрования (.NET 10 / WinForms)
 
 ## Структура проекта
 
